@@ -54,6 +54,3 @@ mvn clean compile
 ```bash
 mvn exec:java
 ```
-
-
-Ветка для проверки: lab7-solution
